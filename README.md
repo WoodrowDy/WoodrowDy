@@ -16,11 +16,11 @@
 #### 최근 작업
 
 <!-- repos:start -->
-- [seonip](https://github.com/WoodrowDy/seonip) — seonip
+- [memories-bot](https://github.com/WoodrowDy/memories-bot) — memories-slack-bot serverless
+- [my-pi](https://github.com/WoodrowDy/my-pi)
 - [forever-addon](https://github.com/WoodrowDy/forever-addon) — forever-addon
+- [seonip](https://github.com/WoodrowDy/seonip) — seonip
 - [clipnote](https://github.com/WoodrowDy/clipnote)
-- [nest-boiler](https://github.com/WoodrowDy/nest-boiler)
-- [go-gin-boiler](https://github.com/WoodrowDy/go-gin-boiler) — go-gin-boiler
 <!-- repos:end -->
 
 <sub>위 두 목록은 GitHub Actions가 매일 갱신합니다.</sub>
