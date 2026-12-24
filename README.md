@@ -15,11 +15,11 @@
 #### 최근 작업
 
 <!-- repos:start -->
+- [choso](https://github.com/WoodrowDy/choso) — Project CHOSO 🛡️ 경비병이 당신의 인프라를 지킵니다.
 - [react-boiler](https://github.com/WoodrowDy/react-boiler) — react-boiler
 - [seonip](https://github.com/WoodrowDy/seonip) — seonip
 - [forever-addon](https://github.com/WoodrowDy/forever-addon) — forever-addon
 - [memories-bot](https://github.com/WoodrowDy/memories-bot) — memories-slack-bot serverless
-- [my-pi](https://github.com/WoodrowDy/my-pi)
 <!-- repos:end -->
 
 <sub>위 두 목록은 GitHub Actions가 매일 갱신합니다.</sub>
