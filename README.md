@@ -1,7 +1,3 @@
-### 필요한 건 직접 만들어 쓰는 백엔드 개발자입니다
-
-배운 것은 [memories](https://github.com/WoodrowDy/memories) 위키에 정리합니다.
-
 #### 최근 정리한 노트
 
 <!-- notes:start -->
